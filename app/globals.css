@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-[#fffaf5] text-[#1d130c] antialiased;
+  background-image:
+    radial-gradient(circle at top right, rgba(250, 204, 21, 0.10), transparent 22%),
+    radial-gradient(circle at top left, rgba(249, 115, 22, 0.08), transparent 20%);
+}
+
+a {
+  @apply transition-colors;
+}
+
+input, textarea, select {
+  @apply outline-none;
+}
